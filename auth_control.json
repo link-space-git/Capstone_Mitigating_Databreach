@@ -1,0 +1,157 @@
+{
+  "users": {
+    "admin": {
+      "password": "$2b$12$gUn/ey3ju1Nx91HOACQgyurlFv2M6CsZ32sNSRJvlXZgKJTAQGsgS",
+      "is_admin": true,
+      "last_login": null,
+      "failed_attempts": 0,
+      "security_questions": {
+        "question1": "What city were you born in?",
+        "answer1": "gAAAAABpEE6gK8dJuvccpFJqbVPUtWnQrSc7YSCUGdSP_cZtOnIJchtO6wazpaTOAXgO5hfiuF_ZIYcwcWIhocBE3YlWNTSggYSFuFD48V-a0MKGiAPAoy2mOutISCgz5As4j4sSstz04tVhm1BOgucB__USBi2bvXQ61laocfqnS_0tGhQ0XIIXfhoqnHjZC3oDl72wpgcT2CZzNu-2JagRNRnp4_oU_Q==",
+        "question2": "What was your first pet's name?",
+        "answer2": "gAAAAABpEE6gLFt9ghVRkmA72vl-KYlz1Fwkd3vKPVW8AC2yq4ImSVq84V4Um1xl2HSChiHx1ALXaeYx6TEtJ0kN3hi9kEoA3PLA9z0VlRkbDToZaV2Hbh7rLQ1VSuNeC58J1z4czrA1LGrSsB1Stdmn5c9HBXrM1LyUSnlBJgPyGyHABMv1J5ApEXsNM9VS4rzdQlUEsk3Kbb3zGMZZLkjOEZPPjnbVxA=="
+      }
+    },
+    "admin1": {
+      "password": "$2b$12$Mxki2vyFQkfscKo81.TT1uWUYCQCy5X/NemiWKGlvemVaAfOd3qp6",
+      "is_admin": true,
+      "last_login": "2025-11-09T16:19:44.261088",
+      "failed_attempts": 0,
+      "security_questions": {
+        "question1": "What city were you born in?",
+        "answer1": "gAAAAABpEE6gHKtRpuwHZDvoE0Ue3FXTUBLx2zblUdtpnhSZWPioee8YgP50JpR9aEzHD1E8QiMy2LXA4ZRZKQchJKIMQUYPcBAJ1IzXwQuTYjSODdtT4pX-Pi_RqduhqcU6I82-NwriGnGQI3EbO7IvZaehN1TF0-ADIpJVQy9FzeAGbqaitz7y3l6vUOJX_quM-jfpAcFJqSmGSmc-bxfKU7Hoi9hOSQ==",
+        "question2": "What was your first pet's name?",
+        "answer2": "gAAAAABpEE6gNcMXSDwU28R9747mmOCKy_NbUDd77jLHO9_Qv94pUevo20-JXsazkpQsETmCeVbnOCgQ8n4bElRcFXwUk_65ZY9q7V8hoh1tRk3aYdjlX8UngrD_G8Zm9LSLwpb9PW_t_mzMIzWXr4sWDlyfeU_GziWoncprSEtHudz2S8Sp0Z7tmZelCh-WytREV_d3R9qM9wHOBmVVo66ALjyJDuAhbA=="
+      }
+    }
+  },
+  "access_control": {
+    "sensitive_extensions": [
+      ".enc",
+      ".secret",
+      ".confidential"
+    ],
+    "admin_only_actions": [
+      "deep_scan",
+      "metadata_modification",
+      "log_export",
+      "user_management",
+      "encryption",
+      "decryption"
+    ],
+    "password_policy": {
+      "min_length": 12,
+      "require_upper": true,
+      "require_lower": true,
+      "require_number": true,
+      "require_special": true,
+      "max_age_days": 90
+    }
+  },
+  "audit_log": [
+    {
+      "timestamp": "2025-11-09T16:15:35.841236",
+      "username": "admin1",
+      "action": "login",
+      "status": "success",
+      "details": "",
+      "ip": "localhost"
+    },
+    {
+      "timestamp": "2025-11-09 16:15:35",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Feature access updated for admin1"
+    },
+    {
+      "timestamp": "2025-11-09 16:15:35",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Session started for user 'admin1'"
+    },
+    {
+      "timestamp": "2025-11-09T16:16:46.187193",
+      "username": "admin1",
+      "action": "login",
+      "status": "success",
+      "details": "",
+      "ip": "localhost"
+    },
+    {
+      "timestamp": "2025-11-09 16:16:46",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Feature access updated for admin1"
+    },
+    {
+      "timestamp": "2025-11-09 16:16:46",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Session started for user 'admin1'"
+    },
+    {
+      "timestamp": "2025-11-09T16:19:06.333201",
+      "username": "admin1",
+      "action": "login",
+      "status": "success",
+      "details": "",
+      "ip": "localhost"
+    },
+    {
+      "timestamp": "2025-11-09 16:19:06",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Feature access updated for admin1"
+    },
+    {
+      "timestamp": "2025-11-09 16:19:06",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Session started for user 'admin1'"
+    },
+    {
+      "timestamp": "2025-11-09T16:19:44.261099",
+      "username": "admin1",
+      "action": "login",
+      "status": "success",
+      "details": "",
+      "ip": "localhost"
+    },
+    {
+      "timestamp": "2025-11-09 16:19:44",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Feature access updated for admin1"
+    },
+    {
+      "timestamp": "2025-11-09 16:19:44",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Session started for user 'admin1'"
+    },
+    {
+      "timestamp": "2025-11-09 16:20:30",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Folder protection enabled: D:/link/Documents/TESTING1PURPOSE"
+    },
+    {
+      "timestamp": "2025-11-09 16:21:10",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Folder protection disabled: D:/link/Documents/TESTING1PURPOSE"
+    },
+    {
+      "timestamp": "2025-11-09 16:22:19",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Created backup: testing backup"
+    },
+    {
+      "timestamp": "2025-11-09 16:22:51",
+      "username": "admin1",
+      "action": "security_log",
+      "message": "Restored 110 items from D:/link/Documents/BACKUP/padlooo to D:/link/Documents/TESTING1PURPOSE"
+    }
+  ]
+}
